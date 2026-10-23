@@ -5,8 +5,7 @@ push: commit
 	git push
 
 commit: add
-	git commit -m "update"
-
+	git commit -m "$(M)"
 add:
 	git add .
 
