@@ -1,6 +1,4 @@
-all:
-	fastapi dev
-
+all:p
 p:push
 
 push: commit
@@ -9,7 +7,7 @@ push: commit
 commit: add
 	git commit -m "update"
 
-add: lint
+add:
 	git add .
 
 lint:
