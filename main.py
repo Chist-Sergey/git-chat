@@ -59,7 +59,6 @@ async def send_message(message: MessageInterface):
     return {"status": "ok", "data": message.model_dump()}
 
 
-
 def test_send_message():
     response = requests.post(
         "http://localhost:8000/messages",
